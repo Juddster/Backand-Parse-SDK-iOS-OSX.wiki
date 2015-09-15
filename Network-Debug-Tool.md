@@ -13,7 +13,7 @@ Set the Parse log level to debug in your `AppDelegate`.
 ```
 
 #### Declare notification selectors
-Declare the notification selectors in your `AppDelegate`. These methods are used to monitor the requests and responses when we get the `PFCommandRunnerWillSendURLRequestNotification` and `PFCommandRunnerDidReceiveURLResponseNotification` notifications. For example, the following two methods log request and response information to console. All the const strings we use in the following codes can be found in `PFConstants.h`.
+Declare the notification selectors in your `AppDelegate`. These methods are used to monitor the requests and responses when we get the `PFNetworkWillSendURLRequestNotification` and `PFNetworkDidReceiveURLResponseNotification` notifications. For example, the following two methods log request and response information to console. All the const strings we use in the following codes can be found in `PFConstants.h`.
 ```objc
 @implementation AppDelegate
 
@@ -41,8 +41,8 @@ Declare the notification selectors in your `AppDelegate`. These methods are used
 #### Register to notification center
 Add monitor methods to the NSNotificationCenter.
 ```objc
-[[NSNotificationCenter defaultCenter] addObserver:self selector:@selector(receiveWillSendURLRequestNotification:) name:PFCommandRunnerWillSendURLRequestNotification object:nil];
-[[NSNotificationCenter defaultCenter] addObserver:self selector:@selector(receiveDidReceiveURLResponseNotification:) name:PFCommandRunnerDidReceiveURLResponseNotification object:nil];
+[[NSNotificationCenter defaultCenter] addObserver:self selector:@selector(receiveWillSendURLRequestNotification:) name:PFNetworkWillSendURLRequestNotification object:nil];
+[[NSNotificationCenter defaultCenter] addObserver:self selector:@selector(receiveDidReceiveURLResponseNotification:) name:PFNetworkDidReceiveURLResponseNotification object:nil];
 ```
 
 #### Monitor
