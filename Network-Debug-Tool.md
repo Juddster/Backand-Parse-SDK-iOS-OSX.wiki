@@ -13,7 +13,7 @@ Set the Parse log level to debug in your `AppDelegate`.
 ```
 
 #### Declare notification selectors
-Declare the notification selectors in your `AppDelegate`. These methods are used to monitor the requests and responses when we get the `PFCommandRunnerWillSendURLRequestNotification` and `PFCommandRunnerDidReceiveURLResponseNotification` notifications. For example, the following two methods log request and response information to console. All the const string we use in the following codes can be found in `PFConstants.h`.
+Declare the notification selectors in your `AppDelegate`. These methods are used to monitor the requests and responses when we get the `PFCommandRunnerWillSendURLRequestNotification` and `PFCommandRunnerDidReceiveURLResponseNotification` notifications. For example, the following two methods log request and response information to console. All the const strings we use in the following codes can be found in `PFConstants.h`.
 ```objc
 @implementation AppDelegate
 
