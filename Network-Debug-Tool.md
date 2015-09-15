@@ -47,3 +47,4 @@ Add monitor methods to the NSNotificationCenter.
 
 #### Monitor
 After the setup, when Parse SDK communicates with Parse server, the related monitor methods will be triggered. Fox example, for the two monitor methods above, you can see the requests and responses in the console like this:
+[[images/ParseNetworkNotification_ScreenShot.png]]
