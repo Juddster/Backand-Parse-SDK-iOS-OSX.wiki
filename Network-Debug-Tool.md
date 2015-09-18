@@ -43,8 +43,13 @@ Add monitor methods to the NSNotificationCenter in your `AppDelegate`.
 ```objc
 @implementation AppDelegate
 
-[[NSNotificationCenter defaultCenter] addObserver:self selector:@selector(receiveWillSendURLRequestNotification:) name:PFNetworkWillSendURLRequestNotification object:nil];
-[[NSNotificationCenter defaultCenter] addObserver:self selector:@selector(receiveDidReceiveURLResponseNotification:) name:PFNetworkDidReceiveURLResponseNotification object:nil];
+- (void)application:(UIApplication *)application didFinishLaunchWithOptions:(NSDictionary *)options {
+    [Parse setLogLevel:PFLogLevelDebug];
+
+    [[NSNotificationCenter defaultCenter] addObserver:self selector:@selector(receiveWillSendURLRequestNotification:) name:PFNetworkWillSendURLRequestNotification object:nil];
+    [[NSNotificationCenter defaultCenter] addObserver:self selector:@selector(receiveDidReceiveURLResponseNotification:) name:PFNetworkDidReceiveURLResponseNotification object:nil];    
+    ....
+}
 
 @end
 ```
