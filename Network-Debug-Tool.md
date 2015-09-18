@@ -41,8 +41,12 @@ Declare the notification selectors in your `AppDelegate`. These methods are used
 #### Register to notification center
 Add monitor methods to the NSNotificationCenter in your `AppDelegate`.
 ```objc
+@implementation AppDelegate
+
 [[NSNotificationCenter defaultCenter] addObserver:self selector:@selector(receiveWillSendURLRequestNotification:) name:PFNetworkWillSendURLRequestNotification object:nil];
 [[NSNotificationCenter defaultCenter] addObserver:self selector:@selector(receiveDidReceiveURLResponseNotification:) name:PFNetworkDidReceiveURLResponseNotification object:nil];
+
+@end
 ```
 
 #### Monitor
