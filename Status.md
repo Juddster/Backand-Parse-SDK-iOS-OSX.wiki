@@ -16,6 +16,7 @@ Also, everything that is not dependent on the REST API (e.g. offline storage) is
 * Automatic/Anonymous Users
 * Social Login (Facebook/Twitter)
 * PFFile
+* PFCloud
 * PFRelation (partially working, but some scenarios don't so, overall, not ready)
 * PFAcl / PFRole
 * PFSession
