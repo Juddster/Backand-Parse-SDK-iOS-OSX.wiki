@@ -1,0 +1,28 @@
+# State of the Project
+
+This page lists the areas I believe to be ready (i.e. working with Backand.com's backend), those that I know are not working yet and misc known issues.
+Bear in mind that I have not tried everything so, please let me know if you find features/issues that are not listed here and I will add them. Also, let me know how important those features are for you so I can prioritize.
+
+**Working**
+* PFObeject
+* PFUser
+* PFQuery
+* PFGeoPoint
+
+Also, everything that is not dependent on the REST API (e.g. offline storage) is expected to just work.
+
+**Not Yet Working**
+* Array fields (e.g. `somePfObject[@"someArrayField"] = @[obj1, obj2, ob3]`)
+* Automatic/Anonymous Users
+* Social Login (Facebook/Twitter)
+* PFFile
+* PFRelation (partially working, but some scenarios don't so, overall, not ready)
+* PFAcl / PFRole
+* PFSession
+* Getting an object count 
+* SelectKeys
+* Limit/Skip
+
+**Known issues**
+* Since automatic user is not yet available, and the client must have a valid session token, you need to use PFUser to either signup or login.
+* After signup, due to a service bug, `[PFUser currentUser]` doesn't hold a valid user object. The fix is in QA. In the mean time, you'll also need to `[PFUser login]` after as successful signup.
