@@ -8,6 +8,7 @@ Bear in mind that I have not tried everything so, please let me know if you find
 * PFUser
 * PFQuery
 * PFGeoPoint
+* PFCloud (see the [PFCloud page][PFCloud Docs] for instructions)
 
 Also, everything that is not dependent on the REST API (e.g. offline storage) is expected to just work.
 
@@ -16,7 +17,6 @@ Also, everything that is not dependent on the REST API (e.g. offline storage) is
 * Automatic/Anonymous Users
 * Social Login (Facebook/Twitter)
 * PFFile
-* PFCloud
 * PFRelation (partially working, but some scenarios don't so, overall, not ready)
 * PFAcl / PFRole
 * PFSession
@@ -27,3 +27,6 @@ Also, everything that is not dependent on the REST API (e.g. offline storage) is
 **Known issues**
 * Since automatic user is not yet available, and the client must have a valid session token, you need to use PFUser to either signup or login.
 * After signup, due to a service bug, `[PFUser currentUser]` doesn't hold a valid user object. The fix is in QA. In the mean time, you'll also need to `[PFUser login]` after as successful signup.
+
+
+[PFCloud Docs]: https://github.com/Juddster/Backand-Parse-SDK-iOS-OSX/wiki/PFCloud
