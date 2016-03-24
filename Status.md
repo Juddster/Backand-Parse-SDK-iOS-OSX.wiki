@@ -26,7 +26,9 @@ Also, everything that is not dependent on the REST API (e.g. offline storage) is
 
 **Known issues**
 * Since automatic user is not yet available, and the client must have a valid session token, you need to use PFUser to either signup or login.
-* After signup, due to a service bug, `[PFUser currentUser]` doesn't hold a valid user object. The fix is in QA. In the mean time, you'll also need to `[PFUser login]` after as successful signup.
 
+* After signup, `[PFUser currentUser]` doesn't hold a valid user object. For now, you'll also need to `[PFUser login]` after as successful signup.
+
+* PFUser expects the users table to be named "users". This is the default in Backand apps and this is also what they name the users table when migrating data from Parse. Using a different name will prevent PFUser from working with that table. You could still access any table by going through PFObject.
 
 [PFCloud Docs]: https://github.com/Juddster/Backand-Parse-SDK-iOS-OSX/wiki/PFCloud
